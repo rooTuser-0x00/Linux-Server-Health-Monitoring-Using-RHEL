@@ -2,7 +2,7 @@
 --------------------------------------------------------------------------------------------------------------------------------
 <img width="1464" height="873" alt="Screenshot 2026-12-10 at 8 00 04 am" src="https://github.com/user-attachments/assets/6c1ddc10-3222-4c10-92df-7a0f75b2c158" />
 
-A self-hosted Linux server monitoring solution built on Red Hat Enterprise Linux 9 (RHEL 9) using Prometheus, Node Exporter, and Grafana. The project monitors server health, tracks system performance, identifies service issues, and supports proactive troubleshooting.
+A self-hosted Linux server monitoring solution built on Red Hat Enterprise Linux (RHEL 9) using Prometheus, Node Exporter, and Grafana. The project monitors server health, tracks system performance, identifies service issues, and supports proactive troubleshooting.
 
 ## Project Overview
 
@@ -16,7 +16,7 @@ A self-hosted Linux server monitoring solution built on Red Hat Enterprise Linux
 
 | Technology | Purpose |
 |---|---|
-| Red Hat Enterprise Linux 9 | Server operating system |
+| Red Hat Enterprise Linux | Server operating system |
 | Prometheus | Monitoring backend and metrics collection |
 | Node Exporter | Collects Linux system metrics |
 | Grafana | Monitoring dashboards and visualization |
@@ -177,7 +177,7 @@ The project is deployed on a RHEL 9 virtual machine.
 
 Main implementation stages:
 
-1. Install and configure RHEL 9.
+1. Install and configure RHEL.
 2. Configure network connectivity and firewall rules.
 3. Install Node Exporter.
 4. Configure Prometheus to scrape Node Exporter metrics.
@@ -242,7 +242,7 @@ sudo journalctl -p warning -b
 
 Through this project, I gained practical experience in:
 
-- Linux server administration using RHEL 9.
+- Linux server administration using RHEL.
 - Prometheus-based infrastructure monitoring.
 - Node Exporter configuration and system metrics collection.
 - Grafana dashboard development.
