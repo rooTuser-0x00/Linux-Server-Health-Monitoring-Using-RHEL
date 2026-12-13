@@ -173,7 +173,7 @@ count(node_systemd_unit_state{name=~".*\\.service",state="active"} == 1)
 
 ## Installation and Configuration
 
-The project is deployed on a RHEL 9 virtual machine.
+The project is deployed on a RHEL virtual machine.
 
 Main implementation stages:
 
